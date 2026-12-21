@@ -1,0 +1,2 @@
+make simulator
+./simulator -gui=apex -do sim/wv.tcl &
